@@ -1,0 +1,5 @@
+tiktoken
+matplotlib
+pytest
+anthropic
+openai
